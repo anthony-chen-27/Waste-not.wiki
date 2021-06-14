@@ -14,7 +14,7 @@
 ### June 14 Monday
 * Complete all work from Sunday - **All**
 * Google Map API setup/figuring out - **Anthony**
-* Set up front end login/signup pages - **Jennifer/Roger**
+* Set up front end login/signup pages - **Jennifer/Roger/Anthony**
 * Set up back end login/signup routes - **Kaz/Roger**
 
 ### June 15 Tuesday
