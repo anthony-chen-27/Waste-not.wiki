@@ -8,7 +8,7 @@
 ## Work Breakdown
 
 ### June 13 Sunday
-* Host a skeleton MERN site
+* Build out a skeleton MERN site
 ### June 14 Monday
 ### June 15 Tuesday
 ### June 16 Wednesday
