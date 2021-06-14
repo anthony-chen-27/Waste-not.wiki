@@ -12,7 +12,7 @@
 * Research Google Map API
 
 ### June 14 Monday
-* Continue and complete the work from Sunday - **All**
+* Complete all work from Sunday - **All**
 
 ### June 15 Tuesday
 ### June 16 Wednesday
