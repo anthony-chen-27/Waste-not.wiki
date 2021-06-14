@@ -14,7 +14,7 @@
 ### June 14 Monday
 * Complete all work from Sunday - **All**
 * Set up front end login/signup pages - **Jennifer**
-* Set up back end login/signup routes - **Kas**
+* Set up back end login/signup routes - **Kaz**
 
 ### June 15 Tuesday
 ### June 16 Wednesday
