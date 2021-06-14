@@ -9,7 +9,10 @@
 
 ### June 13 Sunday
 * Build out a skeleton MERN site
+
 ### June 14 Monday
+* Continue and complete the work from Sunday - **All**
+
 ### June 15 Tuesday
 ### June 16 Wednesday
 ### June 17 Thursday
