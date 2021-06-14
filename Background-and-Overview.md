@@ -1,0 +1,1 @@
+A website for restaurants to list at the end of day if they had leftover food, users are able to go on and see local restaurants that have food.
