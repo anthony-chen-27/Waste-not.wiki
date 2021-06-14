@@ -17,6 +17,19 @@
 * Set up back end login/signup routes - **Kaz/Roger**
 
 ### June 15 Tuesday
+* Complete all work from Monday - **All**
+* Set up front end restaurant profiles - **Jennifer/Roger**
+* Set up back end restaurant profiles - **Kaz/Roger**
+
 ### June 16 Wednesday
+* Complete all work from Tuesday - **All**
+* Set up front end user profiles - **Jennifer/Roger**
+* Set up back end user profiles - **Kaz/Roger**
+
 ### June 17 Thursday
+* Complete all work from Wednesday - **All**
+* Connect backend to Google Map API - **Kaz/Roger**
+* Create/style pages - **Jennifer/Roger**
+
 ### June 18 Friday
+* Complete anything left to be completed - **All**
