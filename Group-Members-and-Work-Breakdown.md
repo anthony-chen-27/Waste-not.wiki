@@ -3,9 +3,9 @@
 * Back-end: Kaz Debear
 * Flex: Roger Yang
 
-## June 13
-## June 14
-## June 15
-## June 16
-## June 17
-## June 18
+## June 13 Sunday
+## June 14 Monday
+## June 15 Tuesday
+## June 16 Wednesday
+## June 17 Thursday
+## June 18 Friday
