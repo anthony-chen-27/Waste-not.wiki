@@ -9,6 +9,7 @@
 
 ### June 13 Sunday
 * Build out a skeleton MERN site
+* Research Google Map API
 
 ### June 14 Monday
 * Continue and complete the work from Sunday - **All**
