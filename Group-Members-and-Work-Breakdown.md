@@ -19,11 +19,12 @@
 
 ### June 15 Tuesday
 * Complete all work from Monday - **All**
+* Delete useless tweet functionalities and files - **Anthony**
 * Finish maps API, write functions to filter restaurants based on radius - **Anthony**
 * Post form page, form for user to post restaurants - **Anthony**
 * Finish userauth frontend/styling - **Jennifer**
 * Set up front end restaurant profiles - **Jennifer/Roger**
-* Seed more restaurant data, SF coordinates - **Kaz**
+* Write all necessary routes that we need, can just render empty components for now - **Kaz**
 * Set up back end restaurant profiles - **Kaz/Roger**
 
 ### June 16 Wednesday
