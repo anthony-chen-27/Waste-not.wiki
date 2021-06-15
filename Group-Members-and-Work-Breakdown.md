@@ -11,7 +11,7 @@
 * Build out a skeleton MERN site
 * Research Google Map API
 
-### **June 14 Monday**
+### June 14 Monday [Over]
 * Complete all work from Sunday - **All**
 * Google Map API setup/figuring out - **Anthony**
 * Set up front end login/signup pages - **Jennifer/Roger/Anthony**
