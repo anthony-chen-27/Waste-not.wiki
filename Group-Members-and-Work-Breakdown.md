@@ -28,9 +28,12 @@
 * Set up back end restaurant profiles - **Kaz/Roger**
 
 ### June 16 Wednesday
-* Complete all work from Tuesday - **All**
-* Set up front end user profiles - **Jennifer/Roger**
-* Set up back end user profiles - **Kaz/Roger**
+* Finish restaurant splash page and create restaurant page **Anthony**
+* Style navbar - **Jennifer/Roger**
+* Clean up CSS on rest of page, add an about team members button somewhere - **Jennifer/Roger**
+* Test to make sure that backend for restaurants and users are working properly **Kaz**
+* Think about any potential features we should implement on backend **Kaz**
+
 
 ### June 17 Thursday
 * Complete all work from Wednesday - **All**
