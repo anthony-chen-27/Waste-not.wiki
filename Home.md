@@ -1,4 +1,4 @@
-### [Waste-Not Live](http://waste-not-aa.herokuapp.com)
+### [Waste-Not Live](https://waste-not-aa.herokuapp.com)
 
 Welcome to the Waste-not wiki!
 
